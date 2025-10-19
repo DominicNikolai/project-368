@@ -1,4 +1,3 @@
-
 let canv, ctx; // canvas and context
 let maxx, maxy; // canvas dimensions
 
